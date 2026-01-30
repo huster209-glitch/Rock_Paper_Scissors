@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.game {
+    width: 500px;
+    margin: auto;
+    margin-top: 300px;
+    text-align: center;
+}
+
+.game img {
+    width: 250px;
+    display: none;
+}
+
+.btn {
+    margin-top: 100px;
+    text-align: center;
+}
+
+button {
+    width: 100px;
+    padding: 10px;
+    border: none;
+    background-color: darkolivegreen;
+}
+
+button:hover {
+    transform: scale(1.1);
+    transition-duration: 1s;
+}
